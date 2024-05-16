@@ -1,7 +1,7 @@
 # Cannot decode NR-RRC messages in Wireshark
 If you cannot decode NR-RRC messages in Wireshark, here is a list to assist your troubleshooting:
 1. Check your Wireshark version is 3.0.0 or higher. NR-RRC is not implemented in older versions of Wireshark.
-2. This project comes with a [`pcap`](https://github.com/louisroyer/RLS-wireshark-dissector/tree/master/pcap) directory that contains some network captures. Try open the latest pcap of this directory and clear any display filter you may have set (don't forget to press enter to apply).
+2. This project comes with a [`pcap`](https://github.com/nextmn/RLS-wireshark-dissector/tree/master/pcap) directory that contains some network captures. Try open the latest pcap of this directory and clear any display filter you may have set (don't forget to press enter to apply).
 If the plugin is correctly installed, you should be able to see the following (using the file `rls_3-2-0.pcapng`):
 ![Screenshot of rls_3-2-0 with the plugin successfully installed](https://user-images.githubusercontent.com/55180044/210788396-fe37f060-b0df-4b6f-9dc0-6fa875df37dc.png)
 If you see the image below instead, your plugin is not correctly installed:
