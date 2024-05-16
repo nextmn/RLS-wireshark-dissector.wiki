@@ -16,7 +16,7 @@ If you have already reloaded your plugins, go to `Help` > `About Wireshark` > `F
 
 Relevant lines are `Personal Lua Plugins` and `Global Lua Plugins` (those ending with `lua scripts` in the `Typical Files` column). The path provided may differ depending on your distribution. Ensure the plugin directory is present (and not empty) at one of those locations. If this installation path was the issue, don't forget to reload your plugins!
 
-5. If you have tried all the above, but this still doesn't work, please [open a new issue](https://github.com/louisroyer/RLS-wireshark-dissector/issues/new). Don't forget to include:
+5. If you have tried all the above, but this still doesn't work, please [open a new issue](https://github.com/nextmn/RLS-wireshark-dissector/issues/new). Don't forget to include:
 * Your exact OS version
 * Your exact Wireshark/Tshark version
 * A copy of your pcap file
